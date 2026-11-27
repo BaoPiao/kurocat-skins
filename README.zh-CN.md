@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-这里收录 [KuroCat 桌宠](https://github.com/BaoPiao/kurocat)的自定义皮肤。请先安装支持自定义皮肤的 KuroCat，例如 5.1.1 或 5.1.2。
+这里收录 [KuroCat 桌宠](https://github.com/BaoPiao/kurocat)的自定义皮肤。请先安装支持自定义皮肤的 KuroCat，例如 5.1.1、5.1.2 或 5.1.3。
 
 ## 安装 COCO
 

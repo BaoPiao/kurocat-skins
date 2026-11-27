@@ -2,7 +2,7 @@
 
 [简体中文](README.zh-CN.md)
 
-Custom skins for [KuroCat](https://github.com/BaoPiao/kurocat). Use a version that supports custom skins, such as 5.1.1 or 5.1.2.
+Custom skins for [KuroCat](https://github.com/BaoPiao/kurocat). Use a version that supports custom skins, such as 5.1.1, 5.1.2, or 5.1.3.
 
 ## COCO
 
