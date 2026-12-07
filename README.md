@@ -1,18 +1,17 @@
-# KuroCat Skins
+# KuroCat 皮肤
 
-[简体中文](README.zh-CN.md)
+[English](README.en.md)
 
-Custom skins for [KuroCat](https://github.com/BaoPiao/kurocat). Use a version that supports custom skins, such as 5.1.1, 5.1.2, or 5.1.3.
+这里收录 [KuroCat 桌宠](https://github.com/BaoPiao/kurocat)的自定义皮肤。请先安装支持自定义皮肤的 KuroCat，例如 5.1.1、5.1.2 或 5.1.3。
 
-## COCO
+## 安装 COCO
 
-![COCO desktop skin preview in KuroCat 5.1.7](images/COCO.png)
+![COCO 在 KuroCat 5.1.7 中的桌宠皮肤预览](images/COCO.png)
 
-The ZIP includes the original COCO skin. To install the version shown above, replace the extracted `COCO.json` with the current [COCO.json](skins/COCO.json) before running the installer.
+ZIP 内附的是初版 COCO。要安装上图所示的版本，请在运行脚本前，用仓库中的新版 [COCO.json](skins/COCO.json) 替换解压目录里的同名文件。
 
-Download [COCO-Skin-Installer.zip](https://github.com/BaoPiao/kurocat-skins/releases/latest/download/COCO-Skin-Installer.zip) and extract it.
+1. 下载并解压 [COCO-Skin-Installer.zip](https://github.com/BaoPiao/kurocat-skins/releases/latest/download/COCO-Skin-Installer.zip)。
+2. 打开解压后的 `installer` 文件夹。**Windows** 双击 `Install-COCO.cmd`，**macOS** 双击 `Install-COCO.command`。
+3. 安装完成后，在 KuroCat 的皮肤菜单里选择 **COCO**。
 
-- **Windows:** Open the `installer` folder and double-click `Install-COCO.cmd`.
-- **macOS:** Open the `installer` folder and double-click `Install-COCO.command`.
-
-Choose **COCO** in the KuroCat skin menu after installation. The installer adds or updates COCO and preserves your other skins. The skin configuration is also available as [COCO.json](skins/COCO.json).
+重复运行脚本会更新 COCO，已有的其他皮肤会保留。也可以单独下载 [COCO.json](skins/COCO.json)。
